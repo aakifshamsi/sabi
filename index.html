@@ -13,19 +13,19 @@
         }
 
         :root {
-            --primary: #e8e8e8;
-            --secondary: #1a1a1a;
-            --accent: #2c3e50;
-            --text: #ffffff;
-            --text-dark: #333333;
-            --border: #444444;
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #e74c3c;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+            --white: #ffffff;
+            --shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--secondary);
-            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
             line-height: 1.6;
+            color: var(--text-color);
         }
 
         .container {
@@ -34,140 +34,153 @@
             padding: 0 20px;
         }
 
-        /* Navbar */
-        .navbar {
-            background-color: var(--accent);
-            padding: 1rem 0;
+        /* Header */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
             position: sticky;
             top: 0;
-            z-index: 100;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
         }
 
-        .navbar .container {
+        .header-container {
             display: flex;
             justify-content: space-between;
             align-items: center;
+            padding: 1rem 20px;
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
         .logo {
             font-size: 1.5rem;
-            font-weight: bold;
+            font-weight: 700;
+            color: var(--primary-color);
         }
 
-        .nav-links {
+        .nav-menu {
             display: flex;
             list-style: none;
             gap: 2rem;
         }
 
-        .nav-links a {
-            color: var(--text);
+        .nav-menu a {
+            color: var(--text-color);
             text-decoration: none;
+            font-weight: 500;
             transition: color 0.3s;
         }
 
-        .nav-links a:hover {
-            color: var(--primary);
+        .nav-menu a:hover {
+            color: var(--accent-color);
         }
 
-        /* Hero */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
-                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23333" width="1200" height="600"/></svg>');
-            background-size: cover;
-            background-position: center;
-            padding: 8rem 0;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+            padding: 8rem 0 6rem;
             text-align: center;
         }
 
         .hero h1 {
             font-size: 3rem;
             margin-bottom: 1rem;
+            font-weight: 700;
         }
 
         .hero p {
             font-size: 1.3rem;
             margin-bottom: 2rem;
-            color: var(--primary);
+            opacity: 0.9;
         }
 
-        /* Buttons */
-        .btn-primary {
+        .btn {
             display: inline-block;
-            background-color: var(--accent);
-            color: var(--text);
-            padding: 1rem 2rem;
+            background: var(--accent-color);
+            color: var(--white);
+            padding: 1rem 2.5rem;
             text-decoration: none;
             border-radius: 5px;
-            transition: background-color 0.3s;
+            font-weight: 600;
+            transition: background 0.3s;
             border: none;
             cursor: pointer;
             font-size: 1rem;
         }
 
-        .btn-primary:hover {
-            background-color: var(--primary);
-            color: var(--secondary);
+        .btn:hover {
+            background: #c0392b;
         }
 
-        /* Services */
+        /* Services Section */
         .services {
             padding: 5rem 0;
-            background-color: #0f0f0f;
+            background: var(--light-bg);
         }
 
-        .services h2 {
+        .section-title {
             text-align: center;
             font-size: 2.5rem;
             margin-bottom: 3rem;
+            color: var(--primary-color);
         }
 
-        .service-grid {
+        .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 2rem;
         }
 
         .service-card {
-            background-color: var(--accent);
+            background: var(--white);
             padding: 2rem;
             border-radius: 10px;
-            transition: transform 0.3s;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
         }
 
         .service-card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
         }
 
         .service-card h3 {
+            color: var(--primary-color);
             margin-bottom: 1rem;
-            color: var(--primary);
+            font-size: 1.5rem;
         }
 
         .service-card .price {
-            display: block;
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 1.2rem;
             margin-top: 1rem;
-            font-weight: bold;
-            color: var(--primary);
+            display: block;
         }
 
-        /* Booking */
+        /* Booking Section */
         .booking {
             padding: 5rem 0;
-            background-color: var(--secondary);
+            background: var(--white);
         }
 
-        .booking h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .subtitle {
-            text-align: center;
-            color: var(--primary);
-            margin-bottom: 3rem;
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--light-bg);
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
         }
 
         .form-group {
@@ -177,7 +190,8 @@
         .form-group label {
             display: block;
             margin-bottom: 0.5rem;
-            color: var(--primary);
+            font-weight: 600;
+            color: var(--primary-color);
         }
 
         .form-group input,
@@ -185,18 +199,17 @@
         .form-group textarea {
             width: 100%;
             padding: 0.8rem;
-            background-color: var(--accent);
-            border: 1px solid var(--border);
+            border: 1px solid #ddd;
             border-radius: 5px;
-            color: var(--text);
             font-size: 1rem;
+            font-family: inherit;
         }
 
         .form-group input:focus,
         .form-group select:focus,
         .form-group textarea:focus {
             outline: none;
-            border-color: var(--primary);
+            border-color: var(--accent-color);
         }
 
         .form-message {
@@ -208,25 +221,21 @@
         }
 
         .form-message.success {
-            background-color: #2ecc71;
-            display: block;
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
         }
 
         .form-message.error {
-            background-color: #e74c3c;
-            display: block;
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
         }
 
-        /* Contact */
+        /* Contact Section */
         .contact {
             padding: 5rem 0;
-            background-color: #0f0f0f;
-        }
-
-        .contact h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
+            background: var(--light-bg);
         }
 
         .contact-grid {
@@ -237,31 +246,47 @@
         }
 
         .contact-item h3 {
-            color: var(--primary);
+            color: var(--primary-color);
             margin-bottom: 1rem;
         }
 
         .contact-item a {
-            color: var(--text);
+            color: var(--text-color);
             text-decoration: none;
         }
 
         .contact-item a:hover {
-            color: var(--primary);
+            color: var(--accent-color);
         }
 
         /* Footer */
         footer {
-            background-color: var(--accent);
+            background: var(--primary-color);
+            color: var(--white);
             padding: 2rem 0;
             text-align: center;
         }
 
         /* Responsive */
         @media (max-width: 768px) {
-            .nav-links {
+            .nav-menu {
+                display: none;
                 flex-direction: column;
-                gap: 1rem;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                box-shadow: var(--shadow);
+                padding: 1rem 0;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
             }
 
             .hero h1 {
@@ -269,36 +294,47 @@
             }
 
             .hero p {
-                font-size: 1rem;
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .booking-form {
+                padding: 1.5rem;
             }
         }
     </style>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
+    <header>
+        <div class="header-container">
             <div class="logo">Massage Downtown Vancouver</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#booking">Book Now</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </nav>
+    </header>
 
     <section id="home" class="hero">
         <div class="container">
             <h1>Professional Massage Therapy</h1>
             <p>Downtown Vancouver's Premier Relaxation Destination</p>
-            <a href="#booking" class="btn-primary">Request Booking</a>
+            <a href="#booking" class="btn">Request Booking</a>
         </div>
     </section>
 
     <section id="services" class="services">
         <div class="container">
-            <h2>Our Services</h2>
-            <div class="service-grid">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
                 <div class="service-card">
                     <h3>Swedish Massage</h3>
                     <p>Classic relaxation massage to ease tension and promote overall well-being.</p>
@@ -325,10 +361,10 @@
 
     <section id="booking" class="booking">
         <div class="container">
-            <h2>Request Your Booking</h2>
-            <p class="subtitle">Fill out the form below and we'll contact you to confirm your appointment</p>
+            <h2 class="section-title">Request Your Booking</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: #666;">Fill out the form below and we'll contact you to confirm your appointment</p>
             
-            <form id="bookingForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <form class="booking-form" id="bookingForm" action="https://formspree.io/f/mbdbjkra" method="POST">
                 <div class="form-group">
                     <label for="name">Full Name *</label>
                     <input type="text" id="name" name="name" required>
@@ -365,7 +401,7 @@
                     <textarea id="message" name="message" rows="4"></textarea>
                 </div>
 
-                <button type="submit" class="btn-primary">Submit Booking Request</button>
+                <button type="submit" class="btn">Submit Booking Request</button>
             </form>
 
             <div id="formMessage" class="form-message"></div>
@@ -374,7 +410,7 @@
 
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Contact Us</h2>
+            <h2 class="section-title">Contact Us</h2>
             <div class="contact-grid">
                 <div class="contact-item">
                     <h3>Email</h3>
@@ -399,24 +435,25 @@
     </footer>
 
     <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+        });
+
+        // Form submission
         document.getElementById('bookingForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
             const form = e.target;
             const formMessage = document.getElementById('formMessage');
-            
-            // Show loading state
             const submitBtn = form.querySelector('button[type="submit"]');
             const originalText = submitBtn.textContent;
+            
             submitBtn.textContent = 'Submitting...';
             submitBtn.disabled = true;
-            
-            // Reset message
             formMessage.className = 'form-message';
             formMessage.textContent = '';
             
-            // Simulate form submission (Formspree handles this)
-            // You'll need to replace 'YOUR_FORM_ID' with your actual Formspree form ID
             setTimeout(() => {
                 formMessage.textContent = 'Thank you! We will contact you shortly to confirm your booking.';
                 formMessage.className = 'form-message success';
@@ -428,7 +465,7 @@
 
         // Smooth scrolling
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
+            anchor.addEventListener('click', function(e) {
                 e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
@@ -436,6 +473,8 @@
                         behavior: 'smooth',
                         block: 'start'
                     });
+                    // Close mobile menu if open
+                    document.getElementById('navMenu').classList.remove('active');
                 }
             });
         });
