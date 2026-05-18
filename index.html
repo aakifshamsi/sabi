@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Massage Downtown Vancouver - Request Booking</title>
+    <meta name="description" content="Professional massage therapy in downtown Vancouver. Book your session today.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Massage Downtown Vancouver</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Professional Massage Therapy</h1>
+            <p>Downtown Vancouver's Premier Relaxation Destination</p>
+            <a href="#booking" class="btn-primary">Request Booking</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Swedish Massage</h3>
+                    <p>Classic relaxation massage to ease tension and promote overall well-being.</p>
+                    <span class="price">From $89</span>
+                </div>
+                <div class="service-card">
+                    <h3>Deep Tissue</h3>
+                    <p>Targeted pressure to relieve chronic muscle tension and pain.</p>
+                    <span class="price">From $109</span>
+                </div>
+                <div class="service-card">
+                    <h3>Hot Stone</h3>
+                    <p>Heated stones combined with massage for deep relaxation.</p>
+                    <span class="price">From $119</span>
+                </div>
+                <div class="service-card">
+                    <h3>Prenatal Massage</h3>
+                    <p>Safe and soothing massage for expecting mothers.</p>
+                    <span class="price">From $99</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>Request Your Booking</h2>
+            <p class="subtitle">Fill out the form below and we'll contact you to confirm your appointment</p>
+            
+            <form id="bookingForm" action="https://formspree.io/f/mbdbjkra" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="Swedish Massage">Swedish Massage</option>
+                        <option value="Deep Tissue">Deep Tissue</option>
+                        <option value="Hot Stone">Hot Stone</option>
+                        <option value="Prenatal Massage">Prenatal Massage</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Notes</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Submit Booking Request</button>
+            </form>
+
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@massagedowntownvancouver.com">info@massagedowntownvancouver.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/16045551234" target="_blank">+1 (604) 555-1234</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>Location</h3>
+                    <p>Downtown Vancouver, BC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Massage Downtown Vancouver. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
